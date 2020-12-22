@@ -42,5 +42,5 @@ add_executable(%{ProjectName} %{CFileName})
 
 target_link_libraries(%{ProjectName} m)
 ```
-A similar problem, as it happens, exists in `Code::Blocks`, which I don't really like. I checked that for the `C++` language this problem does not arise in `Qt Creator`. That is, `CMakeLists.txt` for `C++` works fine.
+A similar problem, as it happens, exists in `Code::Blocks`, which not my preferable IDE. I checked that for the `C++` language this problem does not arise in `Qt Creator`. That is, `CMakeLists.txt` for `C++` works fine.
 
